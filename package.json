@@ -1,0 +1,46 @@
+{
+  "name": "@leozhang325/image-gen",
+  "version": "0.12.5",
+  "description": "Native image generation and editing tools for Agnes Harness agents.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "package.json"
+  ],
+  "license": "Apache-2.0",
+  "author": "shanliuling",
+  "keywords": [
+    "agnes",
+    "image-generation",
+    "gemini",
+    "openai",
+    "comfyui",
+    "seedream",
+    "dashscope",
+    "grok",
+    "glm"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "name": "agh-image-gen",
+        "title": "Image Generation",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "author": "shanliuling"
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
